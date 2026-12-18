@@ -1,0 +1,16 @@
+name: Dismantle
+version: 1.0.0
+main: dev.dismantle.DismantlePlugin
+api-version: '1.21'
+description: Sukuna-inspired piercing slash ability.
+commands:
+  dismantle:
+    description: Get the Dismantle item, or "/dismantle cast" to cast directly
+    usage: /dismantle [cast]
+permissions:
+  dismantle.use:
+    description: Allows casting Dismantle
+    default: true
+  dismantle.give:
+    description: Allows getting the Dismantle item
+    default: op
